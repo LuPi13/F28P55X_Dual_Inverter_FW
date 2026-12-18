@@ -44,7 +44,7 @@ LAUNCHXL-F28P55X를 꽂아 쓰는 자작 듀얼 3상 인버터 보드(48 V, 모�
 
 ## 저장소
 
-- git 저장소 루트는 이 프로젝트 폴더(`<FW>`), 브랜치 `main` [U-2026-12-18]. 원격 `origin` = https://github.com/LuPi13/F2855X_Dual_Inverter_FW [U-2026-12-18].
+- git 저장소 루트는 이 프로젝트 폴더(`<FW>`), 브랜치 `main` [U-2026-12-18]. 원격 `origin` = https://github.com/LuPi13/F28P55X_Dual_Inverter_FW [U-2026-12-18].
 - 빌드 결과물(`CPU1_*/`)과 CCS 임시 파일은 `.gitignore`로 뺀다. SysConfig 생성 파일도 빌드 폴더 안에 생기므로 버전 관리하지 않고 `c2000.syscfg`만 관리한다.
 
 ## 코드 구조
