@@ -1,0 +1,15 @@
+# CCS 빌드 결과물 (빌드 구성 폴더 전체: .obj, .out, .map, 생성 makefile, SysConfig 생성 파일)
+/CPU1_*/
+/Debug/
+/Release/
+
+# clangd 캐시
+.clangd/
+.cache/
+
+# OS·편집기
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
